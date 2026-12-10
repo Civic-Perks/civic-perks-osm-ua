@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":46.66,"west":33.18,"north":46.67,"east":33.19},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6730553391",46.66615,33.18541,"","amenity/toilets"],["way/716415670",46.66621,33.18555,"Дубки","highway/rest_area"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.51,"west":29.16,"north":45.52,"east":29.17},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11205941526",45.51986,29.16511,"","public_transport/stop_position"],["node/11205941525",45.51995,29.16512,"Василівка","highway/bus_stop"]]}

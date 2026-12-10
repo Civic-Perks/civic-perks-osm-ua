@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.77,"west":37.89,"north":48.78,"east":37.9},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3454387896",48.77107,37.89803,"","amenity/townhall"],["way/226576321",48.77165,37.89739,"","amenity/place_of_worship"]]}

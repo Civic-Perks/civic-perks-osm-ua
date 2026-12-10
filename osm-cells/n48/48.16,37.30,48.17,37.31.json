@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.16,"west":37.3,"north":48.17,"east":37.31},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11824909534",48.16033,37.3069,"Нова пошта 1","amenity/post_office"],["way/82203979",48.16267,37.30689,"Хлібокомбінат","landuse/industrial"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":46.56,"west":32.56,"north":46.57,"east":32.57},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6400412297",46.56841,32.56638,"Причал №5","amenity/ferry_terminal"],["way/1533191604",46.56889,32.56768,"","historic/wreck"]]}

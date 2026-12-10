@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":47.99,"west":37.26,"north":48,"east":37.27},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9800999817",47.9901,37.26443,"суд","amenity/courthouse"],["way/295380734",47.99066,37.26884,"Гаражний Кооператив Луч","landuse/garages"]]}

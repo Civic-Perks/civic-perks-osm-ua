@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.79,"west":30.69,"north":50.8,"east":30.7},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4248711273",50.79684,30.69019,"","public_transport/platform"],["node/5277110321",50.7969,30.69021,"Жукин","highway/bus_stop"]]}

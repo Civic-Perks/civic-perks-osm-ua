@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.76,"west":35.28,"north":50.77,"east":35.29},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2497876690",50.76643,35.28748,"Ступівка","railway/halt"],["way/1501142771",50.76656,35.28752,"","public_transport/platform"]]}

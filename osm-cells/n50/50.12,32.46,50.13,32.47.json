@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.12,"west":32.46,"north":50.13,"east":32.47},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3391329272",50.12909,32.46053,"База","railway/halt"],["way/1546420757",50.12915,32.46051,"","public_transport/platform"]]}

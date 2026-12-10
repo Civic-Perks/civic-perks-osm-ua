@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":46.64,"west":32.72,"north":46.65,"east":32.73},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1342121259",46.64009,32.72253,"","man_made/surveillance"],["way/186894736",46.64047,32.72295,"Пост полиции","amenity/police"]]}

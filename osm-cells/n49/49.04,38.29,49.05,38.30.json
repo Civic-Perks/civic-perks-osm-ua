@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.04,"west":38.29,"north":49.05,"east":38.3},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1178981195",49.04001,38.29562,"Володине","public_transport/station"],["way/989293956",49.04011,38.2944,"","public_transport/platform"]]}

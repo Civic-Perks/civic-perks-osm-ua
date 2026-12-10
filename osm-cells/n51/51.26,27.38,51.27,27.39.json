@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.26,"west":27.38,"north":51.27,"east":27.39},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10309821172",51.26253,27.38036,"Остки","highway/bus_stop"],["way/330763857",51.26673,27.38465,"","amenity/kindergarten"]]}

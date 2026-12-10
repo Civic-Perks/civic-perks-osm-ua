@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.26,"west":38.26,"north":48.27,"east":38.27},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5561680823",48.26575,38.26098,"","amenity/fuel"],["way/744612499",48.26579,38.26124,"\"АЗС\"","building/yes"]]}

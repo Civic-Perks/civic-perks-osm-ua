@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.57,"west":34.72,"north":45.58,"east":34.73},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/921283020",45.57505,34.72662,"Нежинский водозабор","barrier/wall"],["node/11218101106",45.57795,34.72792,"","emergency/fire_hydrant"]]}

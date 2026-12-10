@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.48,"west":32.3,"north":48.49,"east":32.31},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1210971846",48.48666,32.30689,"ФОП Барбун О.","building/industrial"],["node/13147829928",48.48993,32.30132,"на вимогу","highway/bus_stop"]]}

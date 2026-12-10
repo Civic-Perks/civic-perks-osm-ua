@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":46.15,"west":30.53,"north":46.16,"east":30.54},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10110626655",46.15037,30.53844,"Новосели","highway/bus_stop"],["way/1080075055",46.15046,30.53531,"","amenity/toilets"]]}

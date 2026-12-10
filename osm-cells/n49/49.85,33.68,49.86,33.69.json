@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.85,"west":33.68,"north":49.86,"east":33.69},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7549292985",49.85817,33.68248,"Автобусна зупинка","highway/bus_stop"],["node/7549292887",49.85842,33.68269,"Магазин","shop/convenience"]]}

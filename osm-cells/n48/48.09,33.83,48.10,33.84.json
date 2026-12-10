@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.09,"west":33.83,"north":48.1,"east":33.84},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1276841617",48.09866,33.83587,"Спокій","public_transport/stop_position"],["way/477356751",48.0987,33.83589,"","public_transport/platform"]]}

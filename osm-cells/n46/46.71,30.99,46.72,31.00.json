@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":46.71,"west":30.99,"north":46.72,"east":31},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7910028274",46.71989,30.99411,"Порт","public_transport/stop_position"],["node/7910028266",46.71999,30.99408,"Порт","highway/bus_stop"]]}

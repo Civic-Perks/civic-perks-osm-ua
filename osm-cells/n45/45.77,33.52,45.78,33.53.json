@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.77,"west":33.52,"north":45.78,"east":33.53},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/30711865",45.7764,33.52431,"Червоное","landuse/residential"],["node/12736249603",45.77674,33.52413,"","emergency/fire_hydrant"]]}

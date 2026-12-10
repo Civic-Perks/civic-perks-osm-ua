@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.48,"west":31.54,"north":48.49,"east":31.55},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4550937266",48.48006,31.54345,"Нова Пошта №1","amenity/post_office"],["way/1523767491",48.484,31.54909,"","leisure/playground"]]}

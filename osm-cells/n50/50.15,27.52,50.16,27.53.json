@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.15,"west":27.52,"north":50.16,"east":27.53},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6264210699",50.1516,27.52571,"","amenity/parking"],["node/6264219808",50.15646,27.52498,"Полонне","highway/bus_stop"]]}

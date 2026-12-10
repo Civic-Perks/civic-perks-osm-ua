@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.02,"west":25.77,"north":49.03,"east":25.78},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/628307860",49.02057,25.77925,"Гаражний кооператив","landuse/garages"],["node/4303930630",49.02554,25.77377,"","amenity/restaurant"]]}

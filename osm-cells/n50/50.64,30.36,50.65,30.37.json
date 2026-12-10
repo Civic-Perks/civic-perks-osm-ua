@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.64,"west":30.36,"north":50.65,"east":30.37},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/843660263",50.64745,30.36343,"150","landuse/forest"],["node/7869633070",50.64863,30.36376,"","amenity/feeding_place"]]}

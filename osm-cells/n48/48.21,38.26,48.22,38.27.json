@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.21,"west":38.26,"north":48.22,"east":38.27},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11672330257",48.21571,38.26699,"","emergency/fire_hydrant"],["way/708710829",48.21713,38.26982,"Техникум № 117","amenity/college"]]}

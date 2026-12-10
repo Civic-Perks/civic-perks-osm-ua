@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":47.97,"west":33.41,"north":47.98,"east":33.42},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12583268602",47.97125,33.41939,"Дитяче відділення ПНД","highway/bus_stop"],["way/144970182",47.97434,33.41472,"Депо","landuse/railway"]]}

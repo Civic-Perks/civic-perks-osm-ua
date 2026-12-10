@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.55,"west":38.3,"north":48.56,"east":38.31},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2865873494",48.55049,38.30153,"Логвинове","public_transport/station"],["way/854535242",48.55055,38.30163,"","public_transport/platform"]]}

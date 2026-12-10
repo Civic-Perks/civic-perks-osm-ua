@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.12,"west":35.19,"north":50.13,"east":35.2},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3045103362",50.12223,35.19789,"","amenity/toilets"],["way/151687928",50.12986,35.19809,"3-й Глобинський ставок","natural/wetland"]]}

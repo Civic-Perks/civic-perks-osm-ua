@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.52,"west":36.11,"north":48.53,"east":36.12},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6388212624",48.52441,36.11717,"","public_transport/stop_position"],["way/675640148",48.52648,36.11294,"","amenity/toilets"]]}

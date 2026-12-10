@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.71,"west":23.65,"north":49.72,"east":23.66},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7706171327",49.71326,23.65317,"","public_transport/stop_position"],["way/474041424",49.71495,23.65158,"UPG","amenity/fuel"]]}

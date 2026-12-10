@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.55,"west":24.58,"north":51.56,"east":24.59},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4078951468",51.55307,24.5827,"","public_transport/stop_position"],["node/4078951404",51.55307,24.58285,"Замшани","highway/bus_stop"]]}

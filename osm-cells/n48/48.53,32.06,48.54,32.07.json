@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.53,"west":32.06,"north":48.54,"east":32.07},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6952443792",48.53185,32.06128,"КТП-136","power/transformer"],["way/742005852",48.53219,32.06164,"","amenity/fuel"]]}

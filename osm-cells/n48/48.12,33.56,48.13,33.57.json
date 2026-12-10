@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.12,"west":33.56,"north":48.13,"east":33.57},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3756055275",48.12798,33.56981,"Пропан","amenity/fuel"],["way/591989877",48.12883,33.56974,"КНС-51","amenity/waste_transfer_station"]]}

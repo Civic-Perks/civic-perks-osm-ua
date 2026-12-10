@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.43,"west":34.17,"north":48.44,"east":34.18},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/255109835",48.43261,34.17155,"","amenity/townhall"],["node/2608548574",48.43267,34.17156,"","amenity/doctors"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.58,"west":29.99,"north":50.59,"east":30},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/135171309",50.58347,29.9987,"Пожежна частина","amenity/fire_station"],["node/5606792721",50.58589,29.99865,"","shop/hardware"]]}

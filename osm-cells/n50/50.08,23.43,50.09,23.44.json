@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.08,"west":23.43,"north":50.09,"east":23.44},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7745708810",50.08004,23.43317,"","amenity/toilets"],["node/7745708808",50.08045,23.43306,"","man_made/water_well"]]}

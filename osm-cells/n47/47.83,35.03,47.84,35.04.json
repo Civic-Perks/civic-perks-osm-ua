@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":47.83,"west":35.03,"north":47.84,"east":35.04},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/200241957",47.83102,35.03987,"Бридж","building/yes"],["node/8752356032",47.83105,35.03997,"ПриватБанк","amenity/atm"]]}

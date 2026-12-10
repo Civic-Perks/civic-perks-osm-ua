@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.38,"west":39.18,"north":49.39,"east":39.19},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8180586075",49.38148,39.18232,"Будинок культури","amenity/community_centre"],["way/879396987",49.38177,39.18068,"","amenity/school"]]}

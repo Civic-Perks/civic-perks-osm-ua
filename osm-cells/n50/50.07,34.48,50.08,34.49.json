@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.07,"west":34.48,"north":50.08,"east":34.49},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/489403379",50.07119,34.4814,"Лікарня","amenity/hospital"],["way/489406309",50.07719,34.4855,"Кладбище","landuse/cemetery"]]}

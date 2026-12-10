@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.07,"west":30.81,"north":48.08,"east":30.82},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5835984054",48.0764,30.81938,"Автобусна зупинка","amenity/bus_station"],["node/5841361385",48.07689,30.81213,"","historic/ruins"]]}

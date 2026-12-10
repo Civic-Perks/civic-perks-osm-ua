@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.51,"west":29.85,"north":49.52,"east":29.86},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12987546401",49.51033,29.85719,"Укрпошта 09350","amenity/post_office"],["way/975710946",49.51053,29.85617,"","leisure/park"]]}

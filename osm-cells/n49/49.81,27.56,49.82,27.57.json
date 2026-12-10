@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.81,"west":27.56,"north":49.82,"east":27.57},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11578583409",49.8157,27.56167,"","amenity/fuel"],["way/372353545",49.81723,27.56053,"ПС-110/35/10 кВ \"Остропіль\"","power/substation"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.73,"west":30.23,"north":50.74,"east":30.24},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7805331752",50.73045,30.23787,"Амбулаторія","amenity/clinic"],["way/275977487",50.73176,30.23846,"ДНЗ Малятко","amenity/kindergarten"]]}

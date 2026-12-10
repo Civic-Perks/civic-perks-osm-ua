@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.35,"west":36.41,"north":45.36,"east":36.42},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/252559464",45.35109,36.41137,"Мичуринское кладбище","landuse/cemetery"],["node/5451392146",45.3568,36.41312,"","emergency/fire_hydrant"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.19,"west":24.69,"north":50.2,"east":24.7},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/502322840",50.19941,24.69875,"Медичний пункт","amenity/doctors"],["node/4930441798",50.19943,24.69889,"","amenity/pharmacy"]]}

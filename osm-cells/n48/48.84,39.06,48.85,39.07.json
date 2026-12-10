@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.84,"west":39.06,"north":48.85,"east":39.07},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1567372684",48.84351,39.06932,"","public_transport/platform"],["node/9442449647",48.84366,39.0693,"Полунична","public_transport/station"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.05,"west":25.72,"north":48.06,"east":25.73},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5007376025",48.05016,25.72877,"","amenity/fuel"],["way/343325166",48.05184,25.72764,"ЗОШ №1","amenity/school"]]}

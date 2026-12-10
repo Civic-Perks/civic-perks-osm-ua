@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.06,"west":25.88,"north":49.07,"east":25.89},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4812968950",49.06984,25.88008,"Медпункт","amenity/doctors"],["way/226012229",49.06991,25.88027,"Орися","amenity/fuel"]]}

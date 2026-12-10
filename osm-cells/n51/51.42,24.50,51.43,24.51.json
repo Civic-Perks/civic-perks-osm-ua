@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.42,"west":24.5,"north":51.43,"east":24.51},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3990816643",51.42689,24.50831,"","public_transport/stop_position"],["node/4010780595",51.42695,24.50832,"Черемшанка","highway/bus_stop"]]}

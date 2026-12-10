@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.73,"west":30.2,"north":50.74,"east":30.21},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2824694643",50.73294,30.20635,"Маршрутка №350","highway/bus_stop"],["node/2825431291",50.73342,30.20269,"Воинам ВОВ","historic/memorial"]]}

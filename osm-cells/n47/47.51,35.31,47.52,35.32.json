@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":47.51,"west":35.31,"north":47.52,"east":35.32},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2033278557",47.51195,35.31009,"Дачна","public_transport/station"],["way/199796807",47.51207,35.31053,"","public_transport/platform"]]}

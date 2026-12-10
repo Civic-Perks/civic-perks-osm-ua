@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":47.91,"west":38.17,"north":47.92,"east":38.18},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/186052013",47.91576,38.17243,"ПМС 191","landuse/railway"],["node/1238488625",47.91586,38.17791,"ПМС","public_transport/station"]]}

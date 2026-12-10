@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.02,"west":32.34,"north":50.03,"east":32.35},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1349094538",50.02498,32.34174,"Писарщина","railway/halt"],["way/580423319",50.02535,32.34199,"","public_transport/platform"]]}

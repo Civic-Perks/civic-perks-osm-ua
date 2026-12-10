@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.43,"west":25.28,"north":50.44,"east":25.29},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3039232492",50.43485,25.2831,"","amenity/toilets"],["node/2588365803",50.43497,25.28287,"А Лопавше","highway/bus_stop"]]}

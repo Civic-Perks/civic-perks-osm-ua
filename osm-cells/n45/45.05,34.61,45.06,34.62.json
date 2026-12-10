@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.05,"west":34.61,"north":45.06,"east":34.62},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/708591729",45.05406,34.61111,"","amenity/school"],["way/371800503",45.05461,34.61748,"Завод стройматериалов","landuse/industrial"]]}

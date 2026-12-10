@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.62,"west":25.13,"north":50.63,"east":25.14},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7817062031",50.62022,25.13335,"","public_transport/stop_position"],["node/7817062036",50.62034,25.1332,"Несвіч","highway/bus_stop"]]}

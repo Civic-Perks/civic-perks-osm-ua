@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.31,"west":24.15,"north":48.32,"east":24.16},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/374860612",48.31081,24.15268,"Сироварня","building/yes"],["node/6749252543",48.31096,24.15279,"RA 060","highway/emergency_access_point"]]}

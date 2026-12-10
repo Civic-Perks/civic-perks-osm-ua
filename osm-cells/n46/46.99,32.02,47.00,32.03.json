@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":46.99,"west":32.02,"north":47,"east":32.03},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8094677931",46.99015,32.02055,"ПМК","highway/bus_stop"],["node/8094677930",46.9902,32.02063,"ПМК","public_transport/stop_position"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.68,"west":35.39,"north":50.69,"east":35.4},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/730123415",50.68614,35.39625,"Клуб","amenity/community_centre"],["node/6839840238",50.68648,35.3961,"","historic/memorial"]]}

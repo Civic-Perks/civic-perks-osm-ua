@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.2,"west":33.91,"north":45.21,"east":33.92},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/268571633",45.20971,33.91143,"","amenity/public_bath"],["node/3765725792",45.20994,33.91161,"Термальный источник","natural/hot_spring"]]}

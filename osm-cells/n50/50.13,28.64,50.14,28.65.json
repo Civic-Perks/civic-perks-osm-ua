@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.13,"west":28.64,"north":50.14,"east":28.65},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7368777449",50.13084,28.64423,"","amenity/vending_machine"],["way/671903557",50.13863,28.64457,"Корнеліс","landuse/plant_nursery"]]}

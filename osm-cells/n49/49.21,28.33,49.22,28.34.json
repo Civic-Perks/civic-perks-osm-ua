@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.21,"west":28.33,"north":49.22,"east":28.34},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1801373069",49.21385,28.33909,"","public_transport/stop_position"],["node/1801373065",49.21393,28.33902,"Медгородок","highway/bus_stop"]]}

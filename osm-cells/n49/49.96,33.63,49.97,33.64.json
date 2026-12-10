@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.96,"west":33.63,"north":49.97,"east":33.64},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/524264459",49.96111,33.63331,"Гаражі","landuse/garages"],["node/2441440342",49.9633,33.63824,"АЗС SVR","amenity/fuel"]]}

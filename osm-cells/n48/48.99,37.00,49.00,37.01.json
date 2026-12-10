@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.99,"west":37,"north":49,"east":37.01},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/343040990",48.99548,37.00234,"Кладбище","landuse/cemetery"],["node/14315980876",48.99958,37.00109,"Червоне","highway/bus_stop"]]}

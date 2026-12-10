@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.78,"west":25.76,"north":50.79,"east":25.77},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8717720185",50.78038,25.76076,"На вимогу","highway/bus_stop"],["node/8717720184",50.78046,25.76076,"","public_transport/stop_position"]]}

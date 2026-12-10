@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.57,"west":32.96,"north":51.58,"east":32.97},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4550937275",51.57071,32.96214,"Нова Пошта №1","amenity/post_office"],["way/239848583",51.57954,32.96922,"Сирзавод","landuse/industrial"]]}

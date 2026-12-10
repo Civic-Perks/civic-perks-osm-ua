@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.76,"west":28.21,"north":48.77,"east":28.22},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11763894344",48.7686,28.21448,"Нова Пошта №1","amenity/post_office"],["way/1088263272",48.76975,28.21177,"Цвинтар","landuse/cemetery"]]}

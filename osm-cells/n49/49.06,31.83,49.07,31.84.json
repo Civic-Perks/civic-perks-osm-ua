@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.06,"west":31.83,"north":49.07,"east":31.84},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3381662086",49.06158,31.83855,"Переїзна","railway/halt"],["way/584877233",49.0618,31.83962,"","public_transport/platform"]]}

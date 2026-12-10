@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.34,"west":35.31,"north":49.35,"east":35.32},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3395623897",49.34801,35.31675,"Коржиха","railway/halt"],["way/1464951155",49.34805,35.31667,"","public_transport/platform"]]}

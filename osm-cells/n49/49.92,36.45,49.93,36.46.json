@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.92,"west":36.45,"north":49.93,"east":36.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7755794448",49.92424,36.45691,"Тока","amenity/charging_station"],["way/158998573",49.92676,36.45182,"ОККО","amenity/fuel"]]}

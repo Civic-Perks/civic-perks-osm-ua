@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.94,"west":23.15,"north":49.95,"east":23.16},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4634094690",49.94906,23.1565,"","amenity/atm"],["node/4390143490",49.94911,23.15647,"WOG","amenity/fuel"]]}

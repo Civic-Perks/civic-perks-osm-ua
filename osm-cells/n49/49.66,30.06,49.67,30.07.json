@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.66,"west":30.06,"north":49.67,"east":30.07},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6804736346",49.6608,30.06044,"","public_transport/stop_position"],["node/4271092717",49.66873,30.0664,"Садовий Гай","highway/bus_stop"]]}

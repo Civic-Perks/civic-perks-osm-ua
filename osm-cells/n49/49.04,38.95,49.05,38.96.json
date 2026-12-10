@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.04,"west":38.95,"north":49.05,"east":38.96},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1567372674",49.04384,38.95722,"","public_transport/platform"],["node/3495643800",49.04418,38.95709,"Штормове","public_transport/station"]]}

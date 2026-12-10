@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.32,"west":35.65,"north":49.33,"east":35.66},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13389803382",49.32207,35.6578,"Шляховий","railway/halt"],["way/1459952340",49.3221,35.65789,"","public_transport/platform"]]}

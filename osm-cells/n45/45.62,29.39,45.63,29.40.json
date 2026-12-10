@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.62,"west":29.39,"north":45.63,"east":29.4},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/265950312",45.62004,29.39943,"Трудове","landuse/residential"],["node/10082854956",45.62112,29.39721,"Нова Пошта №1","amenity/post_office"]]}

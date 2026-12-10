@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.23,"west":37.01,"north":48.24,"east":37.02},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4948138021",48.23862,37.01368,"ВВС","highway/bus_stop"],["way/298141837",48.23968,37.01404,"ВПС-1","power/substation"]]}

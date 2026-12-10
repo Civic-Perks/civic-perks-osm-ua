@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.61,"west":25.38,"north":49.62,"east":25.39},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2984221252",49.61454,25.38602,"","public_transport/stop_position"],["way/294799260",49.61528,25.38468,"Веста","amenity/fuel"]]}

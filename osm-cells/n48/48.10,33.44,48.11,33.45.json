@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.1,"west":33.44,"north":48.11,"east":33.45},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8199445909",48.10169,33.44868,"","amenity/vending_machine"],["way/881678703",48.10619,33.44113,"","amenity/doctors"]]}

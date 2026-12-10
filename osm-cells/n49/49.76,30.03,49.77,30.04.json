@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.76,"west":30.03,"north":49.77,"east":30.04},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2032110901",49.76635,30.03529,"Колодязь","amenity/drinking_water"],["way/896000013",49.76825,30.03279,"","man_made/breakwater"]]}

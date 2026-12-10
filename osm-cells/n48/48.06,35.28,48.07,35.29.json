@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.06,"west":35.28,"north":48.07,"east":35.29},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/307139297",48.06061,35.28647,"НСП-10","barrier/fence"],["node/9166034534",48.06088,35.28535,"ККШ \"М-18 263+637\"","highway/speed_camera"]]}

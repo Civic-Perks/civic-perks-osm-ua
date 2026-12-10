@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.16,"west":27.11,"north":50.17,"east":27.12},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/855654497",50.16883,27.11148,"Vestpol","amenity/fuel"],["node/13575285634",50.16945,27.11306,"Судилків","highway/bus_stop"]]}

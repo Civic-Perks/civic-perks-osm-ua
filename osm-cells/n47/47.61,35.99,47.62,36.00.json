@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":47.61,"west":35.99,"north":47.62,"east":36},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7599080000",47.61697,35.99741,"Каштан","amenity/cafe"],["way/814943470",47.61719,35.99887,"","public_transport/platform"]]}
