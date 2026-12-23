@@ -4,8 +4,9 @@ The named places and the cities of **Ukraine** (UA), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 804,152 places in 90 part(s) of this repository
-- 55,143 cities, towns, villages and hamlets in 7 file(s) under `cities/`
+- 805,393 places in 91 part(s) of this repository
+- 55,252 cities, towns, villages and hamlets in 7 file(s) under `cities/`
+- 78,041 transport stops and 3,455 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **49 cities**, **1,483 towns** and 53,611 smaller settlements, 55,143 rows in all:
+The cities and towns this repository names — **49 cities**, **1,483 towns** and 53,720 smaller settlements, 55,252 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
